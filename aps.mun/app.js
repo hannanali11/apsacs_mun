@@ -109,7 +109,7 @@ const ALLOTMENTS_DATA = [
    { delegate: 'Vishal Kumar', className: '10fb', party: 'PPP', character: 'Syed Murad Ali Shah' },
 
   { delegate: 'Hannan Ali', className: '9fb', party: 'PMLN', character: 'Mian Muhammad Shehbaz Sharif' },
-  { delegate: 'Hassan', className: '9hb', party: 'PMLN', character: 'Rana Tanveer Hussain' },
+  { delegate: 'Hanzalah', className: '9fb', party: 'PMLN', character: 'Rana Tanveer Hussain' },
   { delegate: 'Samiya', className: '10fb', party: 'PMLN', character: 'Maryam Nawaz' },
   { delegate: 'Soneti', className: '9hb', party: 'PMLN', character: 'Dr. Shezra Mansab Ali Khan Kharal' },
   { delegate: 'Kahaf', className: '9hb', party: 'PMLN', character: 'Attaullah Tarar' },
@@ -128,8 +128,8 @@ const ALLOTMENTS_DATA = [
   { delegate: 'Awais', className: '9fb', party: 'PTI', character: 'Salman Akram Raja' },
 
   { delegate: 'Sallahuddin', className: '9hb', party: 'MQM', character: 'Syed Amin-ul-Haque' },
-  { delegate: 'Hanzalah', className: '9fb', party: 'MQM', character: 'Dr. Khalid Maqbool Siddiqui' },
-  { delegate: 'Mansoor', className: '10hb', party: 'MQM', character: 'Syed Mustafa Kamal' },
+  { delegate: 'Mansoor', className: '10hb', party: 'MQM', character: 'Dr. Khalid Maqbool Siddiqui' },
+  { delegate: 'Hassan', className: '9hb', party: 'MQM', character: 'Syed Mustafa Kamal' },
   { delegate: 'Emaan', className: '9hb', party: 'MQM', character: 'Rana Ansar' },
   { delegate: 'Abiha', className: '9hb', party: 'MQM', character: 'Nikhat Shakeel Khan' },
   { delegate: 'Misbah', className: '9hb', party: 'MQM', character: 'Nasreen Jalil' },
