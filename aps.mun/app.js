@@ -119,14 +119,13 @@ const ALLOTMENTS_DATA = [
   { delegate: 'Haseeb', className: '10fb', party: 'PMLN', character: 'Khawaja Muhammad Asif' },
 
   { delegate: 'Hamza', className: '9fb', party: 'PTI', character: 'Sohail Afridi' },
-  { delegate: 'Kathelene', className: '9fb', party: 'PTI', character: 'Zartaj Gul Wazir' },
   { delegate: 'Nahal', className: '9hb', party: 'PTI', character: 'Shandana Gulzar Khan' },
   { delegate: 'Ayaana', className: '9hb', party: 'PTI', character: 'Ayesha Nazir Jutt' },
   { delegate: 'Dua', className: '9hb', party: 'PTI', character: 'Aniqa Mehdi Bhatti' },
   { delegate: 'Ali Hyder', className: '9hb', party: 'PTI', character: 'Asad Qaisar' },
   { delegate: 'Naseer', className: '9hb', party: 'PTI', character: 'Ali Muhammad Khan' },
   { delegate: 'Hafsah', className: '8', party: 'PTI', character: 'Amber Majeed Niazi' },
-  { delegate: 'Memoona', className: '9fb', party: 'PTI', character: 'Kanwal Shauzab' },
+  { delegate: 'Awais', className: '9fb', party: 'PTI', character: 'Salman Akram Raja' },
   { delegate: 'Abiha Fatima', className: '', party: 'PTI', character: 'Aliya Hamza Malik' },
 
   { delegate: 'Sallahuddin', className: '9hb', party: 'MQM', character: 'Syed Amin-ul-Haque' },
