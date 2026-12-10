@@ -136,7 +136,9 @@ const ALLOTMENTS_DATA = [
   { delegate: 'Abiha', className: '9hb', party: 'MQM', character: 'Nikhat Shakeel Khan' },
   { delegate: 'Misbah', className: '9hb', party: 'MQM', character: 'Nasreen Jalil' },
   { delegate: 'Arham', className: '7', party: 'MQM', character: 'Dr. Muhammad Farooq Sattar' },
-
+ { delegate: 'Shifa', className: '8', party: 'MQM', character: 'Mussarrat Bano Warsi' },
+{ delegate: 'Zainab', className: '8', party: 'MQM', character: 'Sumeta Afzal Syed' },
+   
   { delegate: 'Abdul hai', className: '9hb', party: 'JUI-F', character: 'Maulana Fazl-ur-Rehman' },
   { delegate: 'Najma', className: '9hb', party: 'JUI-F', character: 'Aliya Kamran' },
   { delegate: 'Elef', className: '9hb', party: 'JUI-F', character: 'Sadaf Ihsan' },
@@ -144,7 +146,8 @@ const ALLOTMENTS_DATA = [
   { delegate: 'Shahzain buledi', className: '9hb', party: 'JUI-F', character: 'Muhammad Usman Badini' },
   { delegate: 'Ayat', className: '9hb', party: 'JUI-F', character: 'Safia Fazlur Rehman' },
   { delegate: 'Raniya', className: '8', party: 'JUI-F', character: 'Naeema Kishwar Khan' },
-  { delegate: 'Ashir', className: '12fb', party: 'JUI-F', character: 'James Iqbal' }
+  { delegate: 'Ashir', className: '12fb', party: 'JUI-F', character: 'James Iqbal' },
+   { delegate: 'Aanchal', className: '8', party: 'JUI-F', character: 'Arifa Bibi' }
 ];
 
 function formatDelegateName(name) {
