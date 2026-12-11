@@ -107,6 +107,7 @@ const ALLOTMENTS_DATA = [
   { delegate: 'Ali Ayaan', className: '10fb', party: 'PPP', character: 'Bilawal Bhutto Zardari', fees: 'non-paid' },
 { delegate: 'Vishal Kumar', className: '10fb', party: 'PPP', character: 'Syed Murad Ali Shah', fees: 'paid' },
    { delegate: 'Qasim', className: '9hb', party: 'PPP', character: 'Syed Naveed Kamar', fees: 'paid' },
+   
 
   { delegate: 'Hannan', className: '9fb', party: 'PMLN', character: 'Mian Muhammad Shehbaz Sharif', fees: 'paid' },
   { delegate: 'Hanzalah', className: '9fb', party: 'PMLN', character: 'Rana Tanveer Hussain', fees: 'paid' },
@@ -114,7 +115,8 @@ const ALLOTMENTS_DATA = [
   { delegate: 'Soneti', className: '9hb', party: 'PMLN', character: 'Dr. Shezra Mansab Ali Khan Kharal', fees: 'paid' },
   { delegate: 'Kahaf', className: '9hb', party: 'PMLN', character: 'Ataullah tarar', fees: 'paid' },
   { delegate: 'Faizan', className: '12fb', party: 'PMLN', character: 'Sardar Ayaz Sadiq', fees: 'non-paid' },
-  { delegate: 'Haseeb', className: '10fb', party: 'PMLN', character: 'Khuwaja Muhammad Asif', fees: 'paid' },
+  { delegate: 'Haseeb', className: '10fb', party: 'PMLN', character: 'Engr. Amir muqam', fees: 'paid' },
+   { delegate: 'Fatima Arain', className: '9hb', party: 'PMLN', character: 'Marriyum Aurangzeb', fees: 'non-paid' },
 
   { delegate: 'Hamza', className: '9fb', party: 'PTI', character: 'Sohail Afridi', fees: 'paid' },
   { delegate: 'Nahal', className: '9hb', party: 'PTI', character: 'Shandana Gulzar Khan', fees: 'paid' },
