@@ -1297,13 +1297,15 @@ img {
   border-top: 1px dashed var(--color-parchment-border);
 }
 
-.party-filter-pills {
+.party-filter-pills,
+.fee-filter-pills {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
 }
 
-.party-pill {
+.party-pill,
+.fee-pill {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
@@ -1319,26 +1321,30 @@ img {
   transition: all var(--transition);
 }
 
-.party-pill:hover {
+.party-pill:hover,
+.fee-pill:hover {
   border-color: var(--color-gold-600);
   color: var(--color-green-800);
 }
 
-.party-pill.active {
+.party-pill.active,
+.fee-pill.active {
   background: var(--color-green-800);
   color: var(--color-gold-400);
   border-color: var(--color-green-800);
   box-shadow: var(--shadow-sm);
 }
 
-.party-pill .pill-count {
+.party-pill .pill-count,
+.fee-pill .pill-count {
   font-size: 0.72rem;
   padding: 0.08rem 0.42rem;
   border-radius: var(--radius-pill);
   background: rgba(10, 24, 17, 0.08);
 }
 
-.party-pill.active .pill-count {
+.party-pill.active .pill-count,
+.fee-pill.active .pill-count {
   background: rgba(231, 203, 148, 0.2);
   color: var(--color-gold-400);
 }
@@ -1460,6 +1466,29 @@ img {
   background: #f7f1e1;
   color: #7c5611;
   border-color: #e2cf9f;
+}
+
+.fee-badge {
+  display: inline-block;
+  padding: 0.24rem 0.7rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.fee-paid {
+  background: #e6f4ec;
+  color: #14532d;
+  border-color: #b7dfc6;
+}
+
+.fee-unpaid {
+  background: #fbeaea;
+  color: #8b1e24;
+  border-color: #e8c2c4;
 }
 
 .character-name {
