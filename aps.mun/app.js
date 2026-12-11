@@ -124,7 +124,7 @@ const ALLOTMENTS_DATA = [
   { delegate: 'Ali Hyder', className: '9hb', party: 'PTI', character: 'Asad Qaisar', fees: 'non-paid' },
   { delegate: 'Naseer', className: '9hb', party: 'PTI', character: 'Ali Muhammad Khan', fees: 'paid' },
   { delegate: 'Hafsah', className: '8', party: 'PTI', character: 'Amber Majeed Niazi', fees: 'non-paid' },
-     { delegate: 'Awais', className: '9fb', party: 'PTI', character: 'Salman Akram Raja', fees: 'paid' },
+     { delegate: 'Awais', className: '9fb', party: 'PTI', character: 'Adil khan Bazai', fees: 'paid' },
 
   { delegate: 'Minhaj', className: '9hb', party: 'MQM', character: 'Syed Amin-ul-Haque', fees: 'paid' },
   { delegate: 'Hassan', className: '9hb', party: 'MQM', character: 'Dr. Khalid Maqbool Siddiqui', fees: 'paid' },
