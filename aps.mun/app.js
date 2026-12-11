@@ -111,9 +111,7 @@ const ALLOTMENTS_DATA = [
   { delegate: 'Hanzalah', className: '9fb', party: 'PMLN', character: 'Rana Tanveer Hussain', fees: 'paid' },
   { delegate: 'Samiya', className: '10fb', party: 'PMLN', character: 'Maryam Nawaz', fees: 'non-paid' },
   { delegate: 'Soneti', className: '9hb', party: 'PMLN', character: 'Dr. Shezra Mansab Ali Khan Kharal', fees: 'paid' },
-  { delegate: 'Kahaf', className: '9hb', party: 'PMLN', character: 'Mian Muhammad Nawaz Sharif', fees: 'paid' },
-  { delegate: 'Hooriya', className: '8', party: 'PMLN', character: 'Begum Tehmina Daultana.', fees: 'non-paid' },
-  { delegate: 'Fatima', className: '8', party: 'PMLN', character: 'Maryam Orangzeb', fees: 'non-paid' },
+  { delegate: 'Kahaf', className: '9hb', party: 'PMLN', character: 'Ataullah tarar', fees: 'paid' },
   { delegate: 'Faizan', className: '12fb', party: 'PMLN', character: 'Sardar Ayaz Sadiq', fees: 'non-paid' },
   { delegate: 'Haseeb', className: '10fb', party: 'PMLN', character: 'Khuwaja Muhammad Asif', fees: 'paid' },
 
