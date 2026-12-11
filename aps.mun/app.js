@@ -101,7 +101,7 @@ function initPosterLightbox() {
 const ALLOTMENTS_DATA = [
   { delegate: 'Duresha', className: '9hb', party: 'PPP', character: 'Hina Rabbani Khar', fees: 'paid' },
   { delegate: 'Rabia', className: '9hb', party: 'PPP', character: 'Dr. Nafisa Shah', fees: 'paid' },
-  { delegate: 'Rida', className: '9hb', party: 'PPP', character: 'Aseefa Bhutto Zardari', fees: 'non-paid' },
+  { delegate: 'Elaf', className: '9hb', party: 'PPP', character: 'Aseefa Bhutto Zardari', fees: 'paid' },
   { delegate: 'Ahmed Nadeem', className: '9hb', party: 'PPP', character: 'Syed Khursheed Ahmed Shah', fees: 'paid' },
   { delegate: 'Aayan Ali shah', className: '10fb', party: 'PPP', character: 'Asif Ali Zardari', fees: 'non-paid' },
   { delegate: 'Ali Ayaan', className: '10fb', party: 'PPP', character: 'Bilawal Bhutto Zardari', fees: 'non-paid' },
@@ -116,7 +116,6 @@ const ALLOTMENTS_DATA = [
   { delegate: 'Kahaf', className: '9hb', party: 'PMLN', character: 'Ataullah tarar', fees: 'paid' },
   { delegate: 'Faizan', className: '12fb', party: 'PMLN', character: 'Sardar Ayaz Sadiq', fees: 'non-paid' },
   { delegate: 'Haseeb', className: '10fb', party: 'PMLN', character: 'Engr. Amir muqam', fees: 'paid' },
-   { delegate: 'Elaf', className: '9hb', party: 'PMLN', character: 'Marriyum Aurangzeb', fees: 'paid' },
 
   { delegate: 'Hamza', className: '9fb', party: 'PTI', character: 'Sohail Afridi', fees: 'paid' },
   { delegate: 'Nahal', className: '9hb', party: 'PTI', character: 'Shandana Gulzar Khan', fees: 'paid' },
