@@ -106,7 +106,6 @@ const ALLOTMENTS_DATA = [
   { delegate: 'Aayan Ali shah', className: '10fb', party: 'PPP', character: 'Asif Ali Zardari', fees: 'non-paid' },
   { delegate: 'Ali Ayaan', className: '10fb', party: 'PPP', character: 'Bilawal Bhutto Zardari', fees: 'non-paid' },
 { delegate: 'Vishal Kumar', className: '10fb', party: 'PPP', character: 'Syed Murad Ali Shah', fees: 'paid' },
-   { delegate: 'Qasim', className: '9hb', party: 'PPP', character: 'Syed Naveed Kamar', fees: 'paid' },
    
 
   { delegate: 'Hannan', className: '9fb', party: 'PMLN', character: 'Mian Muhammad Shehbaz Sharif', fees: 'paid' },
@@ -143,7 +142,8 @@ const ALLOTMENTS_DATA = [
   { delegate: 'Aanchal', className: '8', party: 'JUI-F', character: 'Arifa Bibi', fees: 'paid' },
   { delegate: 'Ayat', className: '9hb', party: 'JUI-F', character: 'Safia Fazlur Rehman', fees: 'paid' },
   { delegate: 'Raniya ', className: '8', party: 'JUI-F', character: 'Naeema Kishwar Khan', fees: 'paid' },
-  { delegate: 'Ashir', className: '12fb', party: 'JUI-F', character: 'James Iqbal', fees: 'non-paid' }
+  { delegate: 'Ashir', className: '10fb', party: 'JUI-F', character: 'James Iqbal', fees: 'non-paid' },
+   { delegate: 'Qasim', className: '9hb', party: 'JUI-F', character: 'Akram Khan Durrani', fees: 'paid' }
 ];
 
 function formatDelegateName(name) {
